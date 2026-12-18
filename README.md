@@ -42,6 +42,7 @@ python3 scripts/download_data.py                                  # lädt die Da
 python3 scripts/parse_stromnetz.py data/raw/stromnetz_berlin work # liest alle Jahresdateien ein
 python3 scripts/total_load.py data/raw/stromnetz_berlin work      # Gesamtlast 2008–2025
 python3 scripts/heatmap.py work figures/strompuls_berlin_2008-2025.png
+python3 scripts/poster_art.py work figures/strompuls_poster_art.png  # Poster-Motiv ohne Beschriftung
 ```
 
 ## Lizenzen
